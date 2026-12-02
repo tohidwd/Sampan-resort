@@ -1,0 +1,47 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-ink: #0c0f16;      /* page background */
+  --color-picbg: #161b27;    /* card background */
+  --color-line: #262d3d;     /* borders */
+
+  /* Text */
+  --color-text: #f5f6fa;     /* main text */
+  --color-text1: #8fa1b3;    /* muted text */
+
+  /* Brand */
+  --color-yello: #f39c12;    /* main accent: prices, highlights */
+  --color-yello2: #fdcb6e;   /* accent hover */
+  --color-order: #27ae60;    /* WhatsApp / order buttons */
+  --color-hober: #54a0ff;    /* link hover */
+  --color-texthover: #fdcb6e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-yello);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* soft glow behind the hero */
+  .hero-glow {
+    background:
+      radial-gradient(60rem 28rem at 90% -10%, rgb(243 156 18 / 0.16), transparent 60%),
+      radial-gradient(40rem 24rem at -10% 30%, rgb(84 160 255 / 0.10), transparent 60%);
+  }
+}
